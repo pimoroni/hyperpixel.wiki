@@ -1,3 +1,4 @@
+**Useful Links**
 * [README](https://github.com/pimoroni/hyperpixel/blob/master/README.md)
 * [Buy HyperPixel](https://shop.pimoroni.com/products/hyperpixel)
 
