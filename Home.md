@@ -2,6 +2,8 @@
 
 * **Can I control the HyperPixel backlight brightness?** - Not yet, but it's a work in progress. If you're a device-tree ninja, please see: https://github.com/pimoroni/hyperpixel/issues/11
 
+* **How can I switch between HyperPixel and HDMI?** - You should swap between two different config.txt files for different configurations. See: https://forums.pimoroni.com/t/hyperpixel-selective-output-eg-on-boot/5193
+
 * **Can I use any other boards with HyperPixel?** - Mostly, no. HyperPixel uses *all the pins*. However there is an i2c bus (i2c3) available on pins BCM10 (data) and BCM11 (clock) which you can connect additional i2c-only devices.
 
 * **Does HyperPixel work with AndroidThings, Windows IoT, etc** - Not at the moment. HyperPixel is only supported on Raspbian, and since the touch driver and init routines are implemented in Python they wont translate directly to alternatives. 
